@@ -1,0 +1,904 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #fffaf7;
+    color: #50312f;
+}
+
+/* =========================
+   CABEÇALHO
+   ========================= */
+
+.topo {
+    width: 100%;
+    min-height: 92px;
+    padding: 12px 6%;
+    background: linear-gradient(90deg, #f8d5c8, #f9e0d8);
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.marca {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.urso-logo {
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    background: #f5d4bf;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    overflow: hidden;
+}
+
+.urso-logo img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
+}
+
+.topo h1 {
+    font-size: 27px;
+    color: #63333b;
+}
+
+.topo p {
+    margin-top: 5px;
+    color: #80605b;
+}
+
+.topo-direita {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.botao-trajetoria {
+    background: #c55e82;
+    color: white;
+    text-decoration: none;
+
+    padding: 12px 17px;
+    border-radius: 22px;
+
+    font-size: 13px;
+    font-weight: bold;
+
+    transition: 0.3s;
+}
+
+.botao-trajetoria:hover {
+    background: #a9476a;
+    transform: translateY(-2px);
+}
+
+.xp-topo {
+    background: white;
+    padding: 14px 24px;
+    border-radius: 30px;
+
+    font-size: 19px;
+    color: #563c39;
+}
+
+
+/* =========================
+   PÁGINA
+   ========================= */
+
+.pagina {
+    width: 94%;
+    max-width: 1250px;
+    margin: 32px auto 50px;
+}
+
+
+/* =========================
+   PERFIL
+   ========================= */
+
+.perfil {
+    position: relative;
+
+    min-height: 185px;
+
+    background: linear-gradient(110deg, #fffdfa, #fff7f5);
+
+    border: 1px solid #f0cfc8;
+    border-radius: 16px;
+
+    padding: 18px 25px;
+
+    display: flex;
+    align-items: center;
+    gap: 28px;
+
+    overflow: hidden;
+}
+
+.foto-perfil {
+    width: 155px;
+    height: 155px;
+
+    flex-shrink: 0;
+
+    border-radius: 50%;
+    background: #f5c5d2;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 85px;
+
+    border: 2px solid #efb5c5;
+
+    overflow: hidden;
+}
+
+.foto-perfil img {
+    width: 100%;
+    height: 100%;
+
+    object-fit: contain;
+    object-position: center;
+}
+
+.dados-perfil {
+    width: 44%;
+    padding-right: 20px;
+}
+
+.etiqueta {
+    display: inline-block;
+
+    background: #f2aabe;
+    color: #60363b;
+
+    font-weight: bold;
+    font-size: 13px;
+
+    padding: 8px 14px;
+
+    border-radius: 10px;
+}
+
+.dados-perfil h2 {
+    margin-top: 7px;
+    font-size: 27px;
+}
+
+.nivel {
+    margin: 4px 0 10px;
+
+    color: #795957;
+    font-size: 18px;
+}
+
+.barra {
+    width: 100%;
+    height: 17px;
+
+    background: #eadedb;
+
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.progresso {
+    height: 100%;
+
+    background: #bf5f83;
+
+    border-radius: 20px;
+}
+
+.xp-texto {
+    display: block;
+
+    margin-top: 8px;
+
+    font-weight: bold;
+    color: #623f3d;
+}
+
+
+/* =========================
+   MEDALHAS
+   ========================= */
+
+.medalhas {
+    height: 120px;
+
+    border-left: 1px solid #efc8c1;
+
+    padding-left: 25px;
+
+    flex: 1;
+}
+
+.medalhas h3 {
+    margin-bottom: 12px;
+    font-size: 16px;
+}
+
+.medalhas-lista {
+    display: flex;
+    gap: 16px;
+}
+
+.medalhas-lista span {
+    width: 60px;
+    height: 60px;
+
+    border-radius: 50%;
+
+    background: #ffe1a0;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 32px;
+
+    border: 2px solid #f4bd49;
+}
+
+.medalhas-lista span:nth-child(2) {
+    background: #f2c5d3;
+    border-color: #d988a4;
+}
+
+.medalhas-lista .bloqueada {
+    background: #d5d2d2;
+    border-color: #b9b6b6;
+
+    filter: grayscale(1);
+}
+
+.urso-decoracao {
+    align-self: flex-end;
+
+    font-size: 80px;
+
+    margin-right: 5px;
+    margin-bottom: -12px;
+}
+
+
+/* =========================
+   JORNADA
+   ========================= */
+
+.jornada {
+    margin-top: 27px;
+}
+
+.titulo-secao {
+    margin-bottom: 20px;
+}
+
+.titulo-secao h2 {
+    margin-top: 8px;
+
+    font-size: 27px;
+    color: #513536;
+}
+
+.titulo-secao p {
+    margin-top: 5px;
+    color: #7d7372;
+}
+
+
+/* =========================
+   CARDS
+   ========================= */
+
+.cards {
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    gap: 18px;
+}
+
+.card {
+    min-height: 315px;
+
+    padding: 20px;
+
+    border-radius: 13px;
+
+    display: grid;
+
+    grid-template-columns: 42% 1fr;
+
+    gap: 28px;
+
+    border: 1px solid;
+
+    background: #fffdfb;
+
+    align-items: start;
+}
+
+.html-card {
+    border-color: #f0d3bc;
+}
+
+.css-card {
+    border-color: #edc8da;
+    background: #fff9fc;
+}
+
+
+/* =========================
+   IMAGENS DOS CARDS
+   ========================= */
+
+.imagem-card {
+    width: 100%;
+    height: 220px;
+
+    border-radius: 12px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    overflow: hidden;
+
+    background: transparent;
+
+    border: none;
+
+    padding: 0;
+
+    margin: 0;
+}
+
+.css-card .imagem-card {
+    background: transparent;
+    border: none;
+}
+
+
+/* IMAGEM */
+
+.imagem-card img {
+    display: block;
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+    object-position: center;
+
+    border-radius: 12px;
+
+    margin: 0;
+    padding: 0;
+}
+
+
+/* Esconde os emojis que estavam sobre as imagens */
+
+.imagem-card span {
+    display: none;
+}
+
+.imagem-card p {
+    margin-top: 8px;
+    font-size: 12px;
+}
+
+
+/* =========================
+   CONTEÚDO DOS CARDS
+   ========================= */
+
+.conteudo-card {
+    padding-top: 2px;
+}
+
+.linha-card {
+    display: flex;
+
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 10px;
+}
+
+.numero {
+    background: #4ca76b;
+    color: white;
+
+    padding: 7px 11px;
+
+    border-radius: 10px;
+
+    font-weight: bold;
+}
+
+.css-card .numero {
+    background: #c65b86;
+}
+
+.status {
+    padding: 7px 12px;
+
+    border-radius: 15px;
+
+    font-size: 11px;
+    font-weight: bold;
+}
+
+.status.concluido {
+    background: #dff1d8;
+    color: #40834f;
+}
+
+.status.atual {
+    background: #f9d9e8;
+    color: #a23f69;
+}
+
+.card h3 {
+    margin: 13px 0 7px;
+
+    font-size: 27px;
+}
+
+.card p {
+    color: #6f6664;
+
+    line-height: 1.45;
+
+    font-size: 14px;
+}
+
+
+/* =========================
+   INFORMAÇÕES
+   ========================= */
+
+.info-card {
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    gap: 10px;
+
+    margin-top: 15px;
+}
+
+.info-card div {
+    border: 1px solid #e8dedb;
+
+    border-radius: 9px;
+
+    padding: 9px 10px;
+
+    background: #fffafa;
+}
+
+.info-card strong,
+.info-card span {
+    display: block;
+}
+
+.info-card strong {
+    font-size: 12px;
+}
+
+.info-card span {
+    font-size: 11px;
+
+    color: #8b7b77;
+
+    margin-top: 4px;
+}
+
+
+/* =========================
+   BOTÕES
+   ========================= */
+
+.botao {
+    display: inline-block;
+
+    margin-top: 13px;
+
+    background: #c55e82;
+    color: white;
+
+    text-decoration: none;
+
+    padding: 11px 18px;
+
+    border-radius: 10px;
+
+    font-weight: bold;
+    font-size: 13px;
+}
+
+.botao:hover {
+    background: #a9476a;
+}
+
+
+/* =========================
+   RECOMPENSAS
+   ========================= */
+
+.recompensas {
+    margin-top: 25px;
+
+    background: #fffdfb;
+
+    border: 1px solid #f0d9d2;
+
+    border-radius: 14px;
+
+    padding: 20px 24px;
+}
+
+.titulo-recompensas {
+    display: flex;
+
+    align-items: center;
+
+    gap: 15px;
+
+    margin-bottom: 18px;
+}
+
+.icone-trofeu {
+    width: 45px;
+    height: 45px;
+
+    border-radius: 50%;
+
+    background: #e9a6b8;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 23px;
+}
+
+.titulo-recompensas h2 {
+    font-size: 23px;
+    margin: 4px 0;
+}
+
+.titulo-recompensas p {
+    color: #7b706d;
+    font-size: 13px;
+}
+
+
+/* =========================
+   CONQUISTAS
+   ========================= */
+
+.conquistas {
+    display: grid;
+
+    grid-template-columns: repeat(4, 1fr);
+
+    gap: 17px;
+}
+
+.conquista {
+    text-align: center;
+
+    padding: 15px;
+
+    border-radius: 10px;
+
+    border: 1px solid;
+}
+
+.conquista.verde {
+    background: #f3faef;
+    border-color: #d2e8c8;
+}
+
+.conquista.rosa {
+    background: #fff2f5;
+    border-color: #f0ccd7;
+}
+
+.conquista.roxa {
+    background: #f8f4ff;
+    border-color: #dfd2f2;
+}
+
+.conquista.amarela {
+    background: #fff8ee;
+    border-color: #f0dcc4;
+}
+
+.icone-conquista {
+    width: 68px;
+    height: 68px;
+
+    margin: 0 auto 9px;
+
+    border-radius: 50%;
+
+    background: #d9efcd;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 35px;
+}
+
+.rosa .icone-conquista {
+    background: #f3cad6;
+}
+
+.roxa .icone-conquista {
+    background: #dfd0f3;
+}
+
+.amarela .icone-conquista {
+    background: #f8ddb7;
+}
+
+.conquista h3 {
+    font-size: 15px;
+    margin-bottom: 6px;
+}
+
+.conquista p {
+    font-size: 12px;
+
+    color: #776c69;
+
+    margin-bottom: 9px;
+}
+
+
+/* =========================
+   STATUS DAS CONQUISTAS
+   ========================= */
+
+.liberada,
+.bloqueada-status {
+    display: inline-block;
+
+    padding: 6px 15px;
+
+    border-radius: 15px;
+
+    color: white;
+
+    font-size: 11px;
+    font-weight: bold;
+}
+
+.liberada {
+    background: #54b778;
+}
+
+.bloqueada-status {
+    background: #a8aaad;
+}
+
+
+/* =========================
+   RODAPÉ
+   ========================= */
+
+footer {
+    background: #f6d3cc;
+
+    text-align: center;
+
+    padding: 15px;
+
+    color: #704541;
+
+    border-radius: 50% 50% 0 0 / 25% 25% 0 0;
+}
+
+footer p {
+    margin-top: 4px;
+    font-size: 12px;
+}
+
+
+/* =========================
+   TABLET
+   ========================= */
+
+@media (max-width: 900px) {
+
+    .perfil {
+        flex-wrap: wrap;
+    }
+
+    .dados-perfil {
+        width: calc(100% - 190px);
+    }
+
+    .medalhas {
+        width: 100%;
+
+        border-left: none;
+
+        border-top: 1px solid #efc8c1;
+
+        padding: 15px 0 0;
+
+        height: auto;
+    }
+
+    .urso-decoracao {
+        display: none;
+    }
+
+    .conquistas {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+
+/* =========================
+   CELULAR
+   ========================= */
+
+@media (max-width: 700px) {
+
+    .topo {
+        padding: 12px 4%;
+    }
+
+    .topo h1 {
+        font-size: 20px;
+    }
+
+    .topo-direita {
+        gap: 7px;
+    }
+
+    .botao-trajetoria {
+        padding: 9px 11px;
+        font-size: 11px;
+    }
+
+    .xp-topo {
+        padding: 10px 14px;
+        font-size: 14px;
+    }
+
+    .cards {
+        grid-template-columns: 1fr;
+    }
+
+    .card {
+        grid-template-columns: 1fr;
+    }
+
+
+    /* IMAGEM NO CELULAR */
+
+    .imagem-card {
+        width: 100%;
+        height: 220px;
+
+        border: none;
+        padding: 0;
+        margin: 0;
+
+        border-radius: 12px;
+
+        overflow: hidden;
+    }
+
+    .imagem-card img {
+        width: 100%;
+        height: 100%;
+
+        object-fit: cover;
+        object-position: center;
+
+        border-radius: 12px;
+    }
+
+
+    .foto-perfil {
+        width: 110px;
+        height: 110px;
+
+        font-size: 60px;
+    }
+
+    .dados-perfil {
+        width: calc(100% - 140px);
+    }
+
+    .conquistas {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+
+/* =========================
+   CELULAR PEQUENO
+   ========================= */
+
+@media (max-width: 500px) {
+
+    .marca p {
+        display: none;
+    }
+
+    .xp-topo {
+        display: none;
+    }
+
+    .perfil {
+        justify-content: center;
+        text-align: center;
+    }
+
+    .foto-perfil {
+        margin: auto;
+    }
+
+    .dados-perfil {
+        width: 100%;
+    }
+
+    .medalhas-lista {
+        justify-content: center;
+    }
+
+    .conquistas {
+        grid-template-columns: 1fr;
+    }
+
+    .imagem-card {
+        width: 100%;
+        height: 220px;
+
+        border: none;
+        padding: 0;
+
+        border-radius: 12px;
+
+        overflow: hidden;
+    }
+
+    .imagem-card img {
+        width: 100%;
+        height: 100%;
+
+        object-fit: cover;
+        object-position: center;
+
+        border-radius: 12px;
+    }
+}

@@ -1,0 +1,355 @@
+.cabecalho-trajetoria {
+    margin: 30px 0 22px;
+}
+
+.cabecalho-trajetoria h2 {
+    margin-top: 10px;
+    font-size: 30px;
+}
+
+.cabecalho-trajetoria p {
+    margin-top: 5px;
+    color: #7d7372;
+}
+
+
+/* =========================
+   BARRA DE PROGRESSO
+   ========================= */
+
+.progresso-trajetoria {
+    background: #fff;
+
+    border: 1px solid #f0d9d2;
+    border-radius: 14px;
+
+    padding: 18px 22px;
+
+    margin-bottom: 22px;
+}
+
+.progresso-info {
+    display: flex;
+    justify-content: space-between;
+
+    margin-bottom: 10px;
+}
+
+.progresso-info div {
+    display: flex;
+    flex-direction: column;
+
+    gap: 3px;
+}
+
+.progresso-info span {
+    color: #8a7c78;
+    font-size: 13px;
+}
+
+
+/* =========================
+   MAPA DAS FASES
+   ========================= */
+
+.mapa {
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    gap: 18px;
+}
+
+
+/* =========================
+   CARD DA FASE
+   ========================= */
+
+.fase {
+    background: #fffdfb;
+
+    border: 1px solid #ecd9d3;
+    border-radius: 14px;
+
+    padding: 18px;
+
+    display: grid;
+
+    grid-template-columns: 145px minmax(0, 1fr);
+
+    gap: 18px;
+
+    box-shadow: 0 4px 12px rgba(100, 60, 50, 0.06);
+
+    min-width: 0;
+
+    overflow: hidden;
+}
+
+.fase.concluida {
+    border-color: #d4e7ca;
+}
+
+.fase.atual {
+    border-color: #edc8da;
+    background: #fff9fc;
+}
+
+.fase.bloqueada {
+    opacity: 0.62;
+}
+
+
+/* =========================
+   ÁREA DA IMAGEM
+   ========================= */
+
+.fase-imagem {
+    width: 145px;
+    height: 155px;
+
+    min-width: 0;
+    min-height: 0;
+
+    border-radius: 12px;
+
+    background: #f1d6c8;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    overflow: hidden;
+
+    font-size: 58px;
+}
+
+.fase-imagem.css {
+    background: #f3c6db;
+}
+
+.fase-imagem.javascript {
+    background: #e4d8f5;
+}
+
+.fase-imagem.responsividade {
+    background: #d8eaf5;
+}
+
+.fase-imagem.acessibilidade {
+    background: #dcefd5;
+}
+
+.fase-imagem.final {
+    background: #f8e2bf;
+}
+
+
+/* =========================
+   IMAGENS DENTRO DA ÁREA
+   ========================= */
+
+.fase-imagem img {
+    display: block;
+
+    width: 100%;
+    height: 100%;
+
+    max-width: 100%;
+    max-height: 100%;
+
+    object-fit: cover;
+    object-position: center;
+
+    border-radius: 12px;
+
+    margin: 0;
+    padding: 0;
+}
+
+.fase > img {
+    display: block;
+
+    width: 145px;
+    height: 155px;
+
+    max-width: 145px;
+    max-height: 155px;
+
+    min-width: 0;
+    min-height: 0;
+
+    object-fit: cover;
+    object-position: center;
+
+    border-radius: 12px;
+
+    margin: 0;
+    padding: 0;
+}
+
+
+/* =========================
+   CONTEÚDO DA FASE
+   ========================= */
+
+.fase > div:not(.fase-imagem) {
+    min-width: 0;
+}
+
+.fase-topo {
+    display: flex;
+
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 8px;
+
+    min-width: 0;
+}
+
+.fase .numero {
+    background: #4ca76b;
+
+    color: white;
+
+    padding: 6px 10px;
+
+    border-radius: 9px;
+
+    font-weight: bold;
+
+    flex-shrink: 0;
+}
+
+.fase.atual .numero {
+    background: #c65b86;
+}
+
+.fase.bloqueada .numero {
+    background: #a9a4a3;
+}
+
+.fase h3 {
+    font-size: 24px;
+
+    margin: 12px 0 7px;
+
+    color: #50312f;
+
+    /* Evita título saindo do card */
+    overflow-wrap: break-word;
+}
+
+.fase p {
+    color: #6f6664;
+
+    line-height: 1.45;
+
+    font-size: 13px;
+
+    overflow-wrap: break-word;
+}
+
+
+/* =========================
+   INFORMAÇÕES DA FASE
+   ========================= */
+
+.fase-infos {
+    display: flex;
+
+    justify-content: space-between;
+
+    gap: 8px;
+
+    margin-top: 14px;
+
+    padding: 9px;
+
+    border: 1px solid #e9dfdc;
+
+    border-radius: 9px;
+
+    font-size: 11px;
+
+    color: #716662;
+
+    min-width: 0;
+}
+
+.fase-infos strong {
+    color: #a44d70;
+}
+
+
+/* =========================
+   STATUS BLOQUEADO
+   ========================= */
+
+.bloqueado-status {
+    background: #a8aaad;
+
+    color: white;
+
+    padding: 6px 10px;
+
+    border-radius: 14px;
+
+    font-size: 10px;
+
+    font-weight: bold;
+
+    white-space: nowrap;
+}
+
+
+/* =========================
+   TABLET
+   ========================= */
+
+@media (max-width: 950px) {
+
+    .mapa {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+/* =========================
+   CELULAR
+   ========================= */
+
+@media (max-width: 700px) {
+
+    .fase {
+        grid-template-columns: 1fr;
+
+        gap: 15px;
+    }
+
+    .fase-imagem {
+        width: 100%;
+        height: 180px;
+    }
+
+    .fase-imagem img {
+        width: 100%;
+        height: 100%;
+
+        object-fit: cover;
+        object-position: center;
+    }
+
+    .fase > img {
+        width: 100%;
+        height: 180px;
+
+        max-width: 100%;
+        max-height: 180px;
+    }
+
+    .fase-infos {
+        flex-direction: column;
+    }
+}
