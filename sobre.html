@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sobre &amp; Contato | VitaBalance</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="header">
+    <div class="container nav-container">
+      <a href="index.html" class="logo">Vita<span>Balance</span></a>
+      <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menu">&#9776;</button>
+      <nav class="nav" id="nav-menu">
+        <ul class="nav-list">
+          <li><a href="index.html">Início</a></li>
+          <li><a href="pilares.html">Pilares</a></li>
+          <li><a href="checklist.html">Checklist</a></li>
+          <li><a href="sobre.html" class="active">Sobre</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-header">
+      <div class="container">
+        <h1>Sobre o VitaBalance</h1>
+        <p>Conheça nossa missão e envie sugestões de novos hábitos para a plataforma.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container about-container">
+        <div class="about-text">
+          <h2>Nossa Missão</h2>
+          <p>O <strong>VitaBalance</strong> nasceu com o objetivo de ajudar estudantes e jovens adultos a organizarem sua rotina diária de forma simples, visual e sem pressão.</p>
+          <p>Acreditamos que grandes mudanças começam com pequenos hábitos consistentes — como beber mais água, fazer pausas durante os estudos e cuidar da qualidade do sono.</p>
+        </div>
+
+        <!-- Formulário de Sugestão / Contato -->
+        <div class="form-card">
+          <h2>Envie sua Sugestão de Hábito</h2>
+          <form id="contact-form" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="nome">Nome</label>
+                <input type="text" id="nome" placeholder="Seu nome completo">
+              </div>
+              <div class="form-group">
+                <label for="email">E-mail</label>
+                <input type="email" id="email" placeholder="seuemail@exemplo.com">
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="mensagem">Sua Sugestão ou Mensagem</label>
+              <textarea id="mensagem" rows="4" placeholder="Escreva aqui um hábito saudável que você gostaria de ver no site..."></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-block">Enviar Mensagem</button>
+            <p id="form-feedback" class="form-feedback" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-content">
+      <p>VitaBalance &copy; 2026 &mdash; Projeto Final de Autoria Web</p>
+      <ul class="footer-links">
+        <li><a href="index.html">Início</a></li>
+        <li><a href="pilares.html">Pilares</a></li>
+        <li><a href="checklist.html">Checklist</a></li>
+        <li><a href="sobre.html">Sobre</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

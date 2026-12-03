@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pilares do Bem-Estar | VitaBalance</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="header">
+    <div class="container nav-container">
+      <a href="index.html" class="logo">Vita<span>Balance</span></a>
+      <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menu">Menu</button>
+      <nav class="nav" id="nav-menu">
+        <ul class="nav-list">
+          <li><a href="index.html">Início</a></li>
+          <li><a href="pilares.html" class="active">Pilares</a></li>
+          <li><a href="checklist.html">Checklist</a></li>
+          <li><a href="sobre.html">Sobre</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-header">
+      <div class="container">
+        <h1>Os Pilares do Bem-estar</h1>
+        <p>Filtre por categoria e adicione hábitos recomendados diretamente ao seu checklist diário.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="filter-bar" role="group" aria-label="Filtrar pilares">
+          <button class="filter-btn active" data-filter="todos">Todos</button>
+          <button class="filter-btn" data-filter="hidratacao">Hidratação</button>
+          <button class="filter-btn" data-filter="sono">Sono</button>
+          <button class="filter-btn" data-filter="mente">Mente</button>
+          <button class="filter-btn" data-filter="movimento">Movimento</button>
+        </div>
+
+        <div class="cards-grid" id="pilares-grid">
+          <article class="card pilar-card" data-category="hidratacao">
+            <div class="card-body">
+              <span class="tag">Hidratação</span>
+              <h3>Beber 2L de Água</h3>
+              <p>Divida a ingestão ao longo do dia (cerca de 8 copos) para manter o metabolismo ativo e evitar fadiga.</p>
+            </div>
+            <button class="btn btn-primary card-btn add-from-pilar" data-habito="Beber 2L de água" data-cat="Hidratação">Adicionar ao Checklist</button>
+          </article>
+
+          <article class="card pilar-card" data-category="sono">
+            <div class="card-body">
+              <span class="tag">Sono</span>
+              <h3>Dormir 8 Horas</h3>
+              <p>Estabeleça um horário fixo para deitar e acordar, garantindo ciclos completos de descanso profundo.</p>
+            </div>
+            <button class="btn btn-primary card-btn add-from-pilar" data-habito="Dormir 8 horas por noite" data-cat="Sono">Adicionar ao Checklist</button>
+          </article>
+
+          <article class="card pilar-card" data-category="mente">
+            <div class="card-body">
+              <span class="tag">Mente</span>
+              <h3>30 min de Leitura</h3>
+              <p>Substitua o excesso de redes sociais por leitura leve para estimular o foco e relaxar a mente.</p>
+            </div>
+            <button class="btn btn-primary card-btn add-from-pilar" data-habito="30 min de leitura" data-cat="Mente">Adicionar ao Checklist</button>
+          </article>
+
+          <article class="card pilar-card" data-category="movimento">
+            <div class="card-body">
+              <span class="tag">Movimento</span>
+              <h3>Caminhada de 20 min</h3>
+              <p>Uma caminhada ao ar livre melhora a circulação sanguínea, o humor e a saúde cardiovascular.</p>
+            </div>
+            <button class="btn btn-primary card-btn add-from-pilar" data-habito="Caminhada de 20 minutos" data-cat="Movimento">Adicionar ao Checklist</button>
+          </article>
+
+          <article class="card pilar-card" data-category="mente">
+            <div class="card-body">
+              <span class="tag">Mente</span>
+              <h3>Meditação (5 min)</h3>
+              <p>Reserve cinco minutos para respirar profundamente e desacelerar os pensamentos ansiosos.</p>
+            </div>
+            <button class="btn btn-primary card-btn add-from-pilar" data-habito="Meditar por 5 minutos" data-cat="Mente">Adicionar ao Checklist</button>
+          </article>
+
+          <article class="card pilar-card" data-category="movimento">
+            <div class="card-body">
+              <span class="tag">Movimento</span>
+              <h3>Alongar por 10 min</h3>
+              <p>Alivie a tensão nos ombros, pescoço e coluna após longos períodos estudando ou no computador.</p>
+            </div>
+            <button class="btn btn-primary card-btn add-from-pilar" data-habito="Alongar por 10 minutos" data-cat="Movimento">Adicionar ao Checklist</button>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-content">
+      <p>VitaBalance &copy; 2026 &mdash; Projeto Final de Autoria Web</p>
+      <ul class="footer-links">
+        <li><a href="index.html">Início</a></li>
+        <li><a href="pilares.html">Pilares</a></li>
+        <li><a href="checklist.html">Checklist</a></li>
+        <li><a href="sobre.html">Sobre</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

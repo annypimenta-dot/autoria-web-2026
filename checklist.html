@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Meu Checklist Diário | VitaBalance</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="header">
+    <div class="container nav-container">
+      <a href="index.html" class="logo">Vita<span>Balance</span></a>
+      <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menu">&#9776;</button>
+      <nav class="nav" id="nav-menu">
+        <ul class="nav-list">
+          <li><a href="index.html">Início</a></li>
+          <li><a href="pilares.html">Pilares</a></li>
+          <li><a href="checklist.html" class="active">Checklist</a></li>
+          <li><a href="sobre.html">Sobre</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-header">
+      <div class="container">
+        <h1>Meu Checklist Diário</h1>
+        <p>Marque os hábitos concluídos hoje ou adicione novas metas personalizadas à sua lista.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container checklist-wrapper">
+        <div class="checklist-box">
+          <!-- Barra de Progresso -->
+          <div class="progress-header">
+            <span id="progress-message">Vamos começar o dia!</span>
+            <strong id="progress-percent">0% Completo</strong>
+          </div>
+          <div class="progress-bar-bg">
+            <div class="progress-bar-fill" id="progress-fill" style="width: 0%;"></div>
+          </div>
+
+          <!-- Formulário para Adicionar Novo Hábito -->
+          <form id="habit-form" class="habit-form">
+            <input type="text" id="habit-input" placeholder="Ex.: Beber 500ml de água ao acordar..." required>
+            <select id="habit-category" aria-label="Categoria do hábito">
+              <option value="Hidratação">Hidratação</option>
+              <option value="Movimento">Movimento</option>
+              <option value="Mente">Mente</option>
+              <option value="Sono">Sono</option>
+            </select>
+            <button type="submit" class="btn btn-primary">Adicionar</button>
+          </form>
+
+          <!-- Lista Dinâmica de Hábitos -->
+          <ul class="habit-list" id="habit-list">
+            <!-- Itens renderizados pelo JavaScript -->
+          </ul>
+
+          <!-- Ações Extras -->
+          <div class="checklist-actions">
+            <button type="button" id="reset-day-btn" class="btn btn-outline btn-sm">Desmarcar Todos</button>
+            <button type="button" id="restore-default-btn" class="btn btn-secondary btn-sm">Restaurar Padrão</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-content">
+      <p>VitaBalance &copy; 2026 &mdash; Projeto Final de Autoria Web</p>
+      <ul class="footer-links">
+        <li><a href="index.html">Início</a></li>
+        <li><a href="pilares.html">Pilares</a></li>
+        <li><a href="checklist.html">Checklist</a></li>
+        <li><a href="sobre.html">Sobre</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
